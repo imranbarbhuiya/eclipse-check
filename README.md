@@ -38,10 +38,16 @@ curves requires the full pipeline and survey observations.
 | 4.1731096 | Odd eclipses 167.7 minutes earlier | 8.3460298 |
 | 4.7992195 | Odd eclipses 87.3 minutes later | 9.5981766 |
 
-Four of 118 trials trigger warnings. None of the five archived refits trigger
-one. The fifth system had a separate reason for refitting. Four trials lack
-usable three-group depth estimates and two lack timing errors. The output
-lists skipped checks separately. Other checks still run for those stars.
+Four of 118 trials trigger warnings. Of the remaining trials, 73 have enough
+data for all three rules, 33 for only some rules (`partial`) and eight for
+none (`inconclusive`). All five archived refits have enough data for every
+rule and none trigger a warning. The fifth system was refitted separately.
+
+A depth rule needs usable depths in every group and at least three covered
+cycles in at least one group. Timing needs an error estimate and either
+two instruments or one with enough observed eclipses across both parities.
+A warning takes precedence over a skipped rule. Use `--source` for individual
+skip reasons or `--json` for all results.
 
 ## Decision rules
 

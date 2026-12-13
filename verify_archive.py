@@ -40,5 +40,5 @@ if __name__ == "__main__":
     parser.add_argument("archive", type=Path)
     try:
         verify(parser.parse_args().archive)
-    except (OSError, ValueError) as error:
+    except (OSError, ValueError, csv.Error) as error:
         parser.error(str(error))
